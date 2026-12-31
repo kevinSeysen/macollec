@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MaCollec, toutes vos collections</title>
+<meta name="description" content="Rassemblez vos objets de collection par thème et suivez leur valeur.">
+<meta name="theme-color" content="#3b1230">
+<meta name="apple-mobile-web-app-title" content="MaCollec">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><span class="logo">MaCollec</span>
+<nav aria-label="Principal"><a href="#tableau">Tableau de bord</a><a href="#objets">Objets</a><button class="main" id="add">Ajouter</button></nav>
+<button id="who" aria-label="Changer de profil"></button></div></header>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
